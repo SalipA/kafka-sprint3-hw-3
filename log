@@ -1,0 +1,142 @@
+2025-01-24 12:11:23 [2025-01-24 09:11:23,008] INFO Creating connector pg-connector of type io.debezium.connector.postgresql.PostgresConnector (org.apache.kafka.connect.runtime.Worker)
+2025-01-24 12:11:23 [2025-01-24 09:11:23,009] INFO SourceConnectorConfig values:
+2025-01-24 12:11:23     config.action.reload = restart
+2025-01-24 12:11:23     connector.class = io.debezium.connector.postgresql.PostgresConnector
+2025-01-24 12:11:23     errors.log.enable = false
+2025-01-24 12:11:23     errors.log.include.messages = false
+2025-01-24 12:11:23     errors.retry.delay.max.ms = 60000
+2025-01-24 12:11:23     errors.retry.timeout = 0
+2025-01-24 12:11:23     errors.tolerance = none
+2025-01-24 12:11:23     exactly.once.support = requested
+2025-01-24 12:11:23     header.converter = null
+2025-01-24 12:11:23     key.converter = null
+2025-01-24 12:11:23     name = pg-connector
+2025-01-24 12:11:23     offsets.storage.topic = null
+2025-01-24 12:11:23     predicates = []
+2025-01-24 12:11:23     tasks.max = 1
+2025-01-24 12:11:23     topic.creation.groups = []
+2025-01-24 12:11:23     transaction.boundary = poll
+2025-01-24 12:11:23     transaction.boundary.interval.ms = null
+2025-01-24 12:11:23     transforms = [unwrap]
+2025-01-24 12:11:23     value.converter = null
+2025-01-24 12:11:23  (org.apache.kafka.connect.runtime.SourceConnectorConfig)
+2025-01-24 12:11:23 [2025-01-24 09:11:23,009] INFO EnrichedConnectorConfig values:
+2025-01-24 12:11:23     config.action.reload = restart
+2025-01-24 12:11:23     connector.class = io.debezium.connector.postgresql.PostgresConnector
+2025-01-24 12:11:23     errors.log.enable = false
+2025-01-24 12:11:23     errors.log.include.messages = false
+2025-01-24 12:11:23     errors.retry.delay.max.ms = 60000
+2025-01-24 12:11:23     errors.retry.timeout = 0
+2025-01-24 12:11:23     errors.tolerance = none
+2025-01-24 12:11:23     exactly.once.support = requested
+2025-01-24 12:11:23     header.converter = null
+2025-01-24 12:11:23     key.converter = null
+2025-01-24 12:11:23     name = pg-connector
+2025-01-24 12:11:23     offsets.storage.topic = null
+2025-01-24 12:11:23     predicates = []
+2025-01-24 12:11:23     tasks.max = 1
+2025-01-24 12:11:23     topic.creation.groups = []
+2025-01-24 12:11:23     transaction.boundary = poll
+2025-01-24 12:11:23     transaction.boundary.interval.ms = null
+2025-01-24 12:11:23     transforms = [unwrap]
+2025-01-24 12:11:23     transforms.unwrap.add.fields = []
+2025-01-24 12:11:23     transforms.unwrap.add.fields.prefix = __
+2025-01-24 12:11:23     transforms.unwrap.add.headers = []
+2025-01-24 12:11:23     transforms.unwrap.add.headers.prefix = __
+2025-01-24 12:11:23     transforms.unwrap.delete.handling.mode = rewrite
+2025-01-24 12:11:23     transforms.unwrap.drop.fields.from.key = false
+2025-01-24 12:11:23     transforms.unwrap.drop.fields.header.name = null
+2025-01-24 12:11:23     transforms.unwrap.drop.fields.keep.schema.compatible = true
+2025-01-24 12:11:23     transforms.unwrap.drop.tombstones = false
+2025-01-24 12:11:23     transforms.unwrap.negate = false
+2025-01-24 12:11:23     transforms.unwrap.predicate = null
+2025-01-24 12:11:23     transforms.unwrap.route.by.field =
+2025-01-24 12:11:23     transforms.unwrap.type = class io.debezium.transforms.ExtractNewRecordState
+2025-01-24 12:11:23     value.converter = null
+2025-01-24 12:11:23  (org.apache.kafka.connect.runtime.ConnectorConfig$EnrichedConnectorConfig)
+2025-01-24 12:11:23 [2025-01-24 09:11:23,011] INFO EnrichedSourceConnectorConfig values:
+2025-01-24 12:11:23     config.action.reload = restart
+2025-01-24 12:11:23     connector.class = io.debezium.connector.postgresql.PostgresConnector
+2025-01-24 12:11:23     errors.log.enable = false
+2025-01-24 12:11:23     errors.log.include.messages = false
+2025-01-24 12:11:23     errors.retry.delay.max.ms = 60000
+2025-01-24 12:11:23     errors.retry.timeout = 0
+2025-01-24 12:11:23     errors.tolerance = none
+2025-01-24 12:11:23     exactly.once.support = requested
+2025-01-24 12:11:23     header.converter = null
+2025-01-24 12:11:23     key.converter = null
+2025-01-24 12:11:23     name = pg-connector
+2025-01-24 12:11:23     offsets.storage.topic = null
+2025-01-24 12:11:23     predicates = []
+2025-01-24 12:11:23     tasks.max = 1
+2025-01-24 12:11:23     topic.creation.default.exclude = []
+2025-01-24 12:11:23     topic.creation.default.include = [.*]
+2025-01-24 12:11:23     topic.creation.default.partitions = -1
+2025-01-24 12:11:23     topic.creation.default.replication.factor = -1
+2025-01-24 12:11:23     topic.creation.groups = []
+2025-01-24 12:11:23     transaction.boundary = poll
+2025-01-24 12:11:23     transaction.boundary.interval.ms = null
+2025-01-24 12:11:23     transforms = [unwrap]
+2025-01-24 12:11:23     value.converter = null
+2025-01-24 12:11:23  (org.apache.kafka.connect.runtime.SourceConnectorConfig$EnrichedSourceConnectorConfig)
+2025-01-24 12:11:23 [2025-01-24 09:11:23,011] INFO EnrichedConnectorConfig values:
+2025-01-24 12:11:23     config.action.reload = restart
+2025-01-24 12:11:23     connector.class = io.debezium.connector.postgresql.PostgresConnector
+2025-01-24 12:11:23     errors.log.enable = false
+2025-01-24 12:11:23     errors.log.include.messages = false
+2025-01-24 12:11:23     errors.retry.delay.max.ms = 60000
+2025-01-24 12:11:23     errors.retry.timeout = 0
+2025-01-24 12:11:23     errors.tolerance = none
+2025-01-24 12:11:23     exactly.once.support = requested
+2025-01-24 12:11:23     header.converter = null
+2025-01-24 12:11:23     key.converter = null
+2025-01-24 12:11:23     name = pg-connector
+2025-01-24 12:11:23     offsets.storage.topic = null
+2025-01-24 12:11:23     predicates = []
+2025-01-24 12:11:23     tasks.max = 1
+2025-01-24 12:11:23     topic.creation.default.exclude = []
+2025-01-24 12:11:23     topic.creation.default.include = [.*]
+2025-01-24 12:11:23     topic.creation.default.partitions = -1
+2025-01-24 12:11:23     topic.creation.default.replication.factor = -1
+2025-01-24 12:11:23     topic.creation.groups = []
+2025-01-24 12:11:23     transaction.boundary = poll
+2025-01-24 12:11:23     transaction.boundary.interval.ms = null
+2025-01-24 12:11:23     transforms = [unwrap]
+2025-01-24 12:11:23     transforms.unwrap.add.fields = []
+2025-01-24 12:11:23     transforms.unwrap.add.fields.prefix = __
+2025-01-24 12:11:23     transforms.unwrap.add.headers = []
+2025-01-24 12:11:23     transforms.unwrap.add.headers.prefix = __
+2025-01-24 12:11:23     transforms.unwrap.delete.handling.mode = rewrite
+2025-01-24 12:11:23     transforms.unwrap.drop.fields.from.key = false
+2025-01-24 12:11:23     transforms.unwrap.drop.fields.header.name = null
+2025-01-24 12:11:23     transforms.unwrap.drop.fields.keep.schema.compatible = true
+2025-01-24 12:11:23     transforms.unwrap.drop.tombstones = false
+2025-01-24 12:11:23     transforms.unwrap.negate = false
+2025-01-24 12:11:23     transforms.unwrap.predicate = null
+2025-01-24 12:11:23     transforms.unwrap.route.by.field =
+2025-01-24 12:11:23     transforms.unwrap.type = class io.debezium.transforms.ExtractNewRecordState
+2025-01-24 12:11:23     value.converter = null
+2025-01-24 12:11:23  (org.apache.kafka.connect.runtime.ConnectorConfig$EnrichedConnectorConfig)
+2025-01-24 12:11:23 [2025-01-24 09:11:23,014] INFO Instantiated connector pg-connector with version 3.0.6.Final of type class io.debezium.connector.postgresql.PostgresConnector (org.apache.kafka.connect.runtime.Worker)
+2025-01-24 12:11:23 [2025-01-24 09:11:23,015] INFO Finished creating connector pg-connector (org.apache.kafka.connect.runtime.Worker)
+2025-01-24 12:11:23 [2025-01-24 09:11:23,068] INFO Starting PostgresConnectorTask with configuration:
+2025-01-24 12:11:23    connector.class = io.debezium.connector.postgresql.PostgresConnector
+2025-01-24 12:11:23    database.user = postgres-user
+2025-01-24 12:11:23    database.dbname = customers
+2025-01-24 12:11:23    transforms.unwrap.delete.handling.mode = rewrite
+2025-01-24 12:11:23    topic.creation.default.partitions = -1
+2025-01-24 12:11:23    transforms = unwrap
+2025-01-24 12:11:23    database.server.name = customers
+2025-01-24 12:11:23    database.port = 5432
+2025-01-24 12:11:23    table.whitelist = public.customers
+2025-01-24 12:11:23    topic.creation.enable = true
+2025-01-24 12:11:23    topic.prefix = customers
+2025-01-24 12:11:23    task.class = io.debezium.connector.postgresql.PostgresConnectorTask
+2025-01-24 12:11:23    database.hostname = postgres
+2025-01-24 12:11:23    database.password = ********
+2025-01-24 12:11:23    transforms.unwrap.drop.tombstones = false
+2025-01-24 12:11:23    name = pg-connector
+2025-01-24 12:11:23    topic.creation.default.replication.factor = -1
+2025-01-24 12:11:23    transforms.unwrap.type = io.debezium.transforms.ExtractNewRecordState
+2025-01-24 12:11:23    skipped.operations = none
+2025-01-24 12:11:23  (io.debezium.connector.common.BaseSourceTask)
